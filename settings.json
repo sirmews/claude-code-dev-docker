@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": ["*"],
+    "deny": [
+      "Bash(grep:*)",
+      "Bash(find:*)"
+    ]
+  },
+  "env": {
+    "DOCKER_ENVIRONMENT": "true"
+  },
+  "includeCoAuthoredBy": false,
+  "statusLine": {
+    "enabled": true,
+    "format": "docker | {tokens} tokens"
+  }
+}

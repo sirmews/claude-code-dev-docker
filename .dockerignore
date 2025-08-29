@@ -1,0 +1,12 @@
+# Exclude host Claude configuration and files
+.claude/
+~/.claude/
+~/.config/claude/
+
+# Common ignore patterns
+.git/
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local

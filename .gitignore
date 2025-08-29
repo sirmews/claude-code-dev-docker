@@ -1,0 +1,15 @@
+# Docker
+docker-compose.override.yml
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Runtime
+*.pid
+*.tmp

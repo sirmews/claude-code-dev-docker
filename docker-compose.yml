@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  claude-dev:
+    build: .
+    volumes:
+      - .:/workspace
+      - /workspace/.claude  # Exclude host Claude files
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    environment:
+      - TERM=xterm-256color
+    command: bash
