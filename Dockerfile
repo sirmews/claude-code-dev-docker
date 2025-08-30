@@ -16,7 +16,10 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Claude Code
-RUN curl -fsSL https://claude.ai/install.sh | sh
+RUN curl -fsSL https://claude.ai/install.sh | bash
+
+# Add Claude to PATH
+ENV PATH="/root/.local/bin:$PATH"
 
 # Create Claude config directory and set up defaults
 RUN mkdir -p /root/.config/claude
